@@ -1,0 +1,25 @@
+.Home_contener {
+    display: flex;
+    padding: 10px 0px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.Home_contener_wrapper {
+    width: 60%;
+    position: relative;
+    /* border: 2px solid #fff; */
+}
+
+.nav_section{
+    /* border: 2px solid #fff; */
+    display: flex;
+    width: 20%;
+}
+
+.Home_side_contener {
+    /* border: 2px solid #fff; */
+    display: flex;
+    width: 20%;
+}

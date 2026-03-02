@@ -1,0 +1,46 @@
+.home_side_contener {
+    color: aliceblue;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.self_profile {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(61, 61, 61);
+    padding: 10px;
+    border-radius: 20px;
+}
+
+.profile_details{
+    display: flex;
+    gap: 5px;
+}
+.profile_img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+
+.plus_btn{
+    border: none;
+    outline: none;
+    background: none;
+    cursor: pointer;
+    color: #fff;
+    width: 20px;
+    height: 20px;
+    font-size: larger;
+    background-color: rgb(82, 80, 80);
+    border-radius: 50%;
+    padding: 0;
+}
+
+.suggention_list{
+    text-align: center;
+}
+.suggention_list p{
+    text-decoration: 2px underline #F65275;
+}

@@ -1,0 +1,147 @@
+.Storysection {
+  display: flex;
+  flex-direction: row;
+  margin: 10px 0px;
+  padding: 10px;
+  background-color: #3d3d3d;
+  border-radius: 10px;
+}
+
+.left_storysection {
+  position: relative;
+  width: 100px;
+  height: 100px;
+  padding-right: 10px;
+  border-right: 2px solid #F65275;
+}
+
+.plus {
+  position: absolute;
+  bottom: 3%;
+  right: 10%;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.avater {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  margin: 0px 5px;
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(10px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal {
+  background: #313131;
+  padding: 20px;
+  width: 350px;
+  border-radius: 10px;
+  text-align: center;
+}
+.modal h2{
+  color: #fff;
+}
+.preview {
+  width: 100%;
+  margin-top: 10px;
+  border-radius: 8px;
+}
+
+.actions {
+  margin-top: 15px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.actions button {
+  padding: 8px 15px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  background-color: #F65275;
+  color: #fff;
+  font-weight: 600;
+}
+
+.overlay_story_box {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(10px);
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  z-index: 1000;
+}
+
+.close_btn {
+  position: absolute;
+  right: 10%;
+  top: 5%;
+  color: #F65275;
+  cursor: pointer;
+  padding: 10px;
+}
+
+/* .story_box {
+  width: 500px;
+  height: 90vh;
+  border: 2px solid;
+  border-radius: 10px;
+  box-shadow: 0px 0px 3px 5px #F65275;
+
+} */
+.story_item_wrapper {
+  box-shadow: 0px 0px 3px 5px #F65275;
+}
+
+.story_btn {
+  border-radius: 50%;
+  padding: 10px;
+  font-size: larger;
+}
+.story_header{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+}
+.story_profile{
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: 3px solid #F65275;
+}
+.story_name{
+  color: #fff;
+  font-weight: 700;
+}
+.otherstory_profile{
+  margin: 0px 10px;
+}
+.active_avater{
+  border: 3px solid #F65275;
+}
+.profile_details{
+  display: flex;
+  flex-direction: column;
+  color: #fff;
+}
+.date{
+  font-size: 12px;
+}
+.story_item{
+  max-height: 90vh;
+  max-width: 70vw;
+  border-radius: 10px;
+}

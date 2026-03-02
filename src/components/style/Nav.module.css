@@ -1,0 +1,89 @@
+.desktop_nav_contener {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 20px;
+    border: 2px solid #fff;
+    width: 150px;
+    position: fixed;
+    top: 10%;
+    left: 5%;
+    border-radius: 20px;
+    border-top: none;
+    border-bottom: none;
+    z-index: 100;
+}
+
+.desktop_nav_links {
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 5px;
+}
+
+.nav_link {
+    padding: 10px 15px;
+    border-radius: 10px;
+    transition: 0.5s;
+    margin: 0;
+    text-decoration: none;
+    color: white;
+    font-size: larger;
+    text-shadow: 0px 7px 15px #F65275;
+}
+
+.nav_link:hover {
+    background-color: rgb(49, 49, 49);
+    transform: scale(1.2);
+    transition: 0.3s;
+    box-shadow: 0px 7px 15px #F65275;
+}
+
+.more_contener {
+    position: absolute;
+    bottom: 1%;
+    right: -40%;
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    background-color: rgb(46, 45, 45);
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.more_btn {
+    border: none;
+    outline: none;
+    padding: 7px 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 15px;
+    color: black;
+}
+
+.more_btn_logout {
+    border: none;
+    outline: none;
+    padding: 7px 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: #F65275;
+    font-weight: bold;
+    font-size: 15px;
+    color: white;
+}
+
+.Notifactionsbox{
+    height: 70vh;
+    width: 300px;
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.288);
+    right: -170%;
+    border-radius: 10px;
+    box-shadow: 0px 0px 3px 5px #F65275;
+}

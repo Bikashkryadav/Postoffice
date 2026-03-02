@@ -1,0 +1,17 @@
+.contener {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.nav_contener {
+    display: flex;
+}
+
+.reel_contener {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+}

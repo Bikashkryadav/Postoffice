@@ -1,0 +1,23 @@
+.Inlineprofile{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #fff;
+    background-color: #363636;
+    padding: 10px;
+    border-radius: 10px;
+    width: 300px;
+}
+.avater{
+    display: flex;
+    flex-direction: row;
+    gap:10px;
+}
+.avater_img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+.username{
+    font-weight: 500;
+}

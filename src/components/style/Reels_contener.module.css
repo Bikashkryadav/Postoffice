@@ -1,0 +1,69 @@
+.likes{
+    color: #F65275;
+}
+.Reels_contener{
+    display: flex;
+    position: relative;
+    height: 75vh;   
+    border-radius: 10px;
+}
+.video{
+    border-radius: 10px;
+}
+.reels_btn_contener{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+    position: absolute;
+    right: -5%;
+    bottom: 0;
+}
+.reels_btn_contener p{
+    margin: 0;
+}
+.reels_btn{
+    border: none;
+    outline: none;
+    background: none;
+    font-size: larger;
+    cursor: pointer;
+    color: #fff;
+}
+.likes{
+    color: #F65275;
+}
+.count_text{
+    font-size: small;
+    color: #ccc;
+    margin: 0;
+}
+
+.reels_profile_contener{
+    position: absolute;
+    bottom: 0;
+    left: 0%;
+    color: #fff;
+    padding: 10px;
+    border-radius: 10px;
+}
+.avater{
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    align-items: center;
+}
+.avater_img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 2px solid #F65275;
+}
+.avater_name{
+    font-weight: 700;
+}
+.avater_text{
+    font-size: small;
+    margin: 0;
+}
+

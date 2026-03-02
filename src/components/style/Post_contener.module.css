@@ -1,0 +1,116 @@
+.Post_contener{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    background-color: rgb(61, 61, 61);
+    margin: 5px 0px;
+    border-radius: 20px;
+    padding: 10px;
+    color: #fff;
+}
+
+.post_header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #4b4a4a;
+}
+.post_header_left{
+    display: flex;
+    gap: 5px;
+}
+.header_img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+.post_header_right{
+    position: relative;
+}
+.header_details{
+    display: flex;
+    flex-direction: column;
+}
+.username{
+    margin: 0;
+}
+.postdate{
+    margin: 0;
+    font-size: small;
+    color: #ccc;
+}
+.post_header_right p{
+    cursor: pointer;
+}
+.post_details_box{
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    right: 0;
+    top: 12%;
+    background-color: #4b4a4a;
+    padding: 10px;
+    border-radius: 5px;
+    gap: 10px;
+    box-shadow: 0px 10px 10px white;
+}
+.post_btn{
+    border: none;
+    padding: 5px;
+    border-radius: 5px;
+    font-weight: bold;
+    color: #F65275;
+    cursor: pointer;
+}
+.post_center{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.post_dis{
+    font-size: small;
+    color: #fff;
+    font-weight: 600;
+}
+.post_image{
+    max-width: 100%;
+    border-radius: 10px;
+    max-height: 600px;
+}
+.post_bottom{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.post_bottom_left{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.post_bottom_btn{
+    border: none;
+    outline: none;
+    background: none;
+    font-size: larger;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+.like_btn{
+    color: #F65275;
+}
+.post_bottom_btn_save{
+    border: none;
+    outline: none;
+    background: none;
+    font-size: larger;
+    color: #F65275;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+.post_bottom_btn p{
+    margin: 0;
+    font-size: 10px;
+}
